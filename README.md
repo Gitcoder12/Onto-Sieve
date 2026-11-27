@@ -51,3 +51,9 @@ Do not treat a syntactically valid triple as a true statement. Source quality an
 - Validating a person-to-organization knowledge-graph triple
 - Quarantining a record with an unsupported predicate
 - Releasing a corrected triple after human source review
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
