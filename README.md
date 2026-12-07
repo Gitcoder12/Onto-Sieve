@@ -1,5 +1,19 @@
 # Onto-Sieve
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Runnable MVP](#runnable-mvp) | Chapter |
+| 02 · [Architecture](#architecture) | Chapter |
+| 03 · [Next](#next) | Chapter |
+| 04 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 Validate and quarantine malformed, unsupported or insufficiently sourced triple records before they enter an ontology-grounded agent's memory or evidence store.
 
 ## Runnable MVP
@@ -52,8 +66,3 @@ Do not treat a syntactically valid triple as a true statement. Source quality an
 - Quarantining a record with an unsupported predicate
 - Releasing a corrected triple after human source review
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
